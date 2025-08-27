@@ -1,0 +1,118 @@
+[2025-08-26 17:31:21] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:32]: content='{\n\n\n"business_background": "The 12306 system uses SKU to represent a specific train ticket product, including ticket type, train number, seat type, travel date, and travel segment information.",\n"function_points": [\n{\n"dimension": "乘车区间",\n"description": "决定票务的基本属性"\n},\n{\n"dimension": "车次",\n"description": "每个车次的座位类别和票价可能不同"\n},\n{\n"dimension": "座位类型",\n"description": "根据车次和列车种类，座位可能有多个类型"\n},\n{\n"dimension": "日期",\n"description": "在高峰时段（如节假日）和非高峰时段（如平日），票价和票量会有很大差异"\n},\n{\n"dimension": "动态票价",\n"description": "系统根据实时的需求和剩余票量来调整票价"\n}\n]\n\n\n\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n' additional_kwargs={} response_metadata={} id='run--7b0a9118-1463-4e47-8e8d-1ac0f6bd624e-0'
+[2025-08-26 20:11:12] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:34]: content='{\n  "response": "The 12306 system calculates SKU based on a combination of factors including train number, seat type, travel date, travel segment, and dynamic pricing.",\n  "function_points": [\n    {\n      "name": "train_number",\n      "description": "Determines the basic attributes of the ticket, such as price and remaining quantity."\n    },\n    {\n      "name": "seat_type",\n      "description": "Defines different types of seats with varying prices, such as hard seat, soft seat, business class, etc."\n    },\n    {\n      "name": "travel_date",\n      "description": "Affects the ticket price and remaining quantity due to seasonal demand fluctuations."\n    },\n    {\n      "name": "travel_segment",\n      "description": "Identifies the specific route or journey, resulting in different prices and quantities for each segment."\n    },\n    {\n      "name": "dynamic_pricing",\n      "description": "Adjusts ticket prices based on real-time demand and remaining inventory to ensure optimal sales."\n    }\n  ]\n}' additional_kwargs={} response_metadata={'model': 'llama3.2:3b-instruct-fp16', 'created_at': '2025-08-26T12:11:12.3874896Z', 'message': {'role': 'assistant', 'content': ''}, 'done_reason': 'stop', 'done': True, 'total_duration': 86497991300, 'load_duration': 15705611500, 'prompt_eval_count': 2058, 'prompt_eval_duration': 29886614700, 'eval_count': 219, 'eval_duration': 40829174100} id='run--b932b7bb-d351-40e2-9a34-4e2a590ca5f5-0'
+[2025-08-26 20:20:01] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:35]: {
+  "response": "12306系统中的SKU计算逻辑是基于乘车区间、车次、席位类型、日期和动态定价等多个维度综合起来计算出的每一张票的具体信息，用于精确、实时地管理和展示票务信息。",
+  "function_points": [
+    {
+      "name": "乘车区间",
+      "description": "决定了票务的基本属性，影响票价、剩余票量等"
+    },
+    {
+      "name": "车次",
+      "description": "每个车次的座位类别和票价可能不同"
+    },
+    {
+      "name": "席位类型",
+      "description": "根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等"
+    },
+    {
+      "name": "日期",
+      "description": "影响票价、剩余票量等，高峰时段和非高峰时段的票价可能有差异"
+    },
+    {
+      "name": "动态定价",
+      "description": "根据剩余票量和需求情况动态调整票价"
+    }
+  ]
+}
+[2025-08-26 20:20:01] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:45]: 12306系统中的SKU计算逻辑是基于乘车区间、车次、席位类型、日期和动态定价等多个维度综合起来计算出的每一张票的具体信息，用于精确、实时地管理和展示票务信息。
+[2025-08-26 20:20:01] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:46]: [{'name': '乘车区间', 'description': '决定了票务的基本属性，影响票价、剩余票量等'}, {'name': '车次', 'description': '每个车次的座位类别和票价可能不同'}, {'name': '席位类型', 'description': '根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等'}, {'name': '日期', 'description': '影响票价、剩余票量等，高峰时段和非高峰时段的票价可能有差异'}, {'name': '动态定价', 'description': '根据剩余票量和需求情况动态调整票价'}]
+[2025-08-26 20:23:56] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:35]: {
+  "response": "12306系统中的SKU计算逻辑是基于乘车区间、车次、席位类型、日期和动态定价等多个维度综合起来计算出的每一张票的具体信息，用于精确、实时地管理和展示票务信息。",
+  "function_points": [
+    {
+      "name": "乘车区间",
+      "description": "决定了票务的基本属性，影响票价、剩余票量等"
+    },
+    {
+      "name": "车次",
+      "description": "每个车次的座位类别和票价可能不同，影响SKU的定义"
+    },
+    {
+      "name": "席位类型",
+      "description": "根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等"
+    },
+    {
+      "name": "日期",
+      "description": "影响票价、剩余票量等，高峰时段和非高峰时段的票价可能有很大差异"
+    },
+    {
+      "name": "动态定价",
+      "description": "根据剩余票量和需求情况动态调整票价，提高或降低票价"
+    }
+  ]
+}
+[2025-08-26 20:23:56] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:45]: 12306系统中的SKU计算逻辑是基于乘车区间、车次、席位类型、日期和动态定价等多个维度综合起来计算出的每一张票的具体信息，用于精确、实时地管理和展示票务信息。
+[2025-08-26 20:23:56] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:46]: [{'name': '乘车区间', 'description': '决定了票务的基本属性，影响票价、剩余票量等'}, {'name': '车次', 'description': '每个车次的座位类别和票价可能不同，影响SKU的定义'}, {'name': '席位类型', 'description': '根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等'}, {'name': '日期', 'description': '影响票价、剩余票量等，高峰时段和非高峰时段的票价可能有很大差异'}, {'name': '动态定价', 'description': '根据剩余票量和需求情况动态调整票价，提高或降低票价'}]
+[2025-08-26 20:27:42] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:35]: {
+  "response": "12306 系统中 SKU 计算逻辑主要用于计算和管理火车票产品的库存和价格，根据乘车区间、车次、席位类型、日期和动态定价等多个维度生成每一张具体的火车票产品",
+  "function_points": [
+    {
+      "name": "乘车区间",
+      "description": "决定了票务的基本属性，影响票价和剩余票量"
+    },
+    {
+      "name": "车次",
+      "description": "每个车次的座位类别和票价可能不同"
+    },
+    {
+      "name": "席位类型",
+      "description": "根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等"
+    },
+    {
+      "name": "日期",
+      "description": "影响票价和剩余票量，高峰时段（如节假日）和非高峰时段（如平日）可能有不同的票价"
+    },
+    {
+      "name": "动态定价",
+      "description": "根据剩余票量和需求情况动态调整票价"
+    }
+  ]
+}
+[2025-08-26 20:27:42] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:45]: 12306 系统中 SKU 计算逻辑主要用于计算和管理火车票产品的库存和价格，根据乘车区间、车次、席位类型、日期和动态定价等多个维度生成每一张具体的火车票产品
+[2025-08-26 20:27:42] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:46]: [{'name': '乘车区间', 'description': '决定了票务的基本属性，影响票价和剩余票量'}, {'name': '车次', 'description': '每个车次的座位类别和票价可能不同'}, {'name': '席位类型', 'description': '根据车次和列车种类，座位可能有多个类型，常见的如硬座、软座、商务座、一等座、二等座等'}, {'name': '日期', 'description': '影响票价和剩余票量，高峰时段（如节假日）和非高峰时段（如平日）可能有不同的票价'}, {'name': '动态定价', 'description': '根据剩余票量和需求情况动态调整票价'}]
+[2025-08-26 20:30:27] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:35]: {
+  "response": "12306 系统中 SKU 计算逻辑主要用于计算和管理火车票产品的库存和价格",
+  "function_points": [
+    {
+      "name": "乘车区间",
+      "description": "决定了票务的基本属性，影响票价、剩余票量等",
+      "examples": ["北京—上海", "北京—广州"]
+    },
+    {
+      "name": "车次",
+      "description": "每个车次的座位类别和票价可能不同",
+      "examples": ["G123", "D456"]
+    },
+    {
+      "name": "座位类型",
+      "description": "根据车次和列车种类，座位可能有多个类型",
+      "examples": ["硬座", "软卧", "商务座", "一等座", "二等座"]
+    },
+    {
+      "name": "日期",
+      "description": "影响票价、剩余票量和座位可用性",
+      "examples": ["春节", "平日"]
+    },
+    {
+      "name": "动态票价",
+      "description": "根据剩余票量和需求情况调整票价",
+      "examples": ["剩余票量低时提高票价", "剩余票量多时降低票价"]
+    }
+  ]
+}
+[2025-08-26 20:30:27] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:45]: 12306 系统中 SKU 计算逻辑主要用于计算和管理火车票产品的库存和价格
+[2025-08-26 20:30:27] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:46]: [{'name': '乘车区间', 'description': '决定了票务的基本属性，影响票价、剩余票量等', 'examples': ['北京—上海', '北京—广州']}, {'name': '车次', 'description': '每个车次的座位类别和票价可能不同', 'examples': ['G123', 'D456']}, {'name': '座位类型', 'description': '根据车次和列车种类，座位可能有多个类型', 'examples': ['硬座', '软卧', '商务座', '一等座', '二等座']}, {'name': '日期', 'description': '影响票价、剩余票量和座位可用性', 'examples': ['春节', '平日']}, {'name': '动态票价', 'description': '根据剩余票量和需求情况调整票价', 'examples': ['剩余票量低时提高票价', '剩余票量多时降低票价']}]
+[2025-08-26 21:03:55] INFO - C:\Users\qiuji\Desktop\PRDCase\utils\io.py[line:31]: Successfully saved result to data/tmp/summary.json
+[2025-08-26 21:03:55] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:46]: 12306 系统中 SKU 计算逻辑主要用于计算和管理火车票产品的库存和价格
+[2025-08-26 21:03:55] DEBUG - C:\Users\qiuji\Desktop\PRDCase\CaseGen.py[line:47]: [{'name': '乘车区间', 'description': '决定了票务的基本属性，影响票价、剩余票量等', 'examples': ['北京—上海', '北京—广州']}, {'name': '车次', 'description': '每个车次的座位类别和票价可能不同', 'examples': ['G123', 'D456']}, {'name': '座位类型', 'description': '根据车次和列车种类，座位可能有多个类型', 'examples': ['硬座', '软卧', '商务座', '一等座', '二等座']}, {'name': '日期', 'description': '影响票价、剩余票量和座位可用性', 'examples': ['春节', '平日']}, {'name': '动态票价', 'description': '根据剩余票量和需求情况调整票价', 'examples': ['剩余票量低时提高票价', '剩余票量多时降低票价']}]

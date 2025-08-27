@@ -1,0 +1,21 @@
+练习项目: 
+    -  构建一个聊天机器人作为基础服务，需要完成: 
+       -  调用模型api，实现基础的对话功能
+       -  使用fastapi搭建服务器，来将这个调用api聊天的能力做成接口
+       -  使用mysql设计一个数据库表，存储用户与模型的聊天记录
+          -  需要设计的数据表格
+            - 用户个人信息列表(user_id, account, password)
+            - 用户聊天记录列表(user_id, conversation_id, message_id, parent_message_id, create_time)
+    
+    -  基于PRD生成case
+       -  使用面向对象的方法拆分几个功能
+          -  PRD 读取，提取global_context, function_points
+          -  然后循环遍历 function_points
+          -  对于每个 function_point，结合 global_context 生成用例
+             -  用户需要包含以下四个部分
+                -  用户标题
+                -  前提条件
+                -  执行步骤
+                -  预期结果
+          - 使用去重模型来对生成的样例进行去重
+          - 得到最终的测试用例
